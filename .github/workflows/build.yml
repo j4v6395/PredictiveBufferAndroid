@@ -26,7 +26,7 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           sdk: given
-          platform: ${{ matrix.platform }}
+          target: ${{ matrix.platform }}
           combine: true
           android-min-sdk: 23
 
